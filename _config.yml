@@ -11,9 +11,9 @@ language: zh-CN
 timezone: 'Asia/Shanghai'
 
 # URL
-## 仓库名是 hl.github.io → 站点在 https://akaciki-ai.github.io/hl.github.io/ 子路径下
-url: https://akaciki-ai.github.io/hl.github.io
-root: /hl.github.io/
+## 仓库名 akaciki-ai.github.io → 站点在 https://akaciki-ai.github.io/
+url: https://akaciki-ai.github.io
+root: /
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
@@ -90,5 +90,5 @@ theme: landscape
 # Deployment
 deploy:
   type: git
-  repo: git@github.com:akaciki-ai/hl.github.io.git
+  repo: git@github.com:akaciki-ai/akaciki-ai.github.io.git
   branch: main

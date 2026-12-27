@@ -42,10 +42,10 @@ background_title: 图片来自网络
 favicon: /images/default-avatar.jpg
 
 #Userinfo
-author: akaciki-ai
-slogan: 记录学习与生活
-# avatar: /images/code-title.png
-avatar_title: 图片来自网络
+author: 信落尘
+slogan: ''
+avatar: /images/avatar.png
+avatar_title: 信落尘
 
 # Article code panel: cloud doorframe mac
 highlightPanel: cloud

@@ -85,7 +85,7 @@ ignore:
 
 # Extensions
 ## 主题：先用默认 landscape，之后换成古风主题
-theme: landscape
+theme: antiquity
 
 # Deployment
 deploy:
